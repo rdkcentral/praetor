@@ -1,4 +1,4 @@
-module github.com/xmidt-org/praetor
+module github.com/rdkcentral/praetor
 
 go 1.26.10
 

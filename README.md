@@ -2,11 +2,15 @@
 
 praetor integrates go.uber.org/fx with consul.
 
-[![Build Status](https://github.com/xmidt-org/praetor/workflows/CI/badge.svg)](https://github.com/xmidt-org/praetor/actions)
-[![codecov.io](http://codecov.io/github/xmidt-org/praetor/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/praetor?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/praetor/blob/main/LICENSE)
-[![GitHub release](https://img.shields.io/github/release/xmidt-org/praetor.svg)](https://github.com/xmidt-org/praetor/releases)
-[![PkgGoDev](https://pkg.go.dev/badge/github.com/xmidt-org/praetor)](https://pkg.go.dev/github.com/xmidt-org/praetor)
+[![Build Status](https://github.com/rdkcentral/praetor/workflows/CI/badge.svg)](https://github.com/rdkcentral/praetor/actions)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/praetor/blob/main/LICENSE)
+[![GitHub release](https://img.shields.io/github/release/rdkcentral/praetor.svg)](https://github.com/rdkcentral/praetor/releases)
+[![PkgGoDev](https://pkg.go.dev/badge/github.com/rdkcentral/praetor)](https://pkg.go.dev/github.com/rdkcentral/praetor)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/praetor](https://github.com/xmidt-org/praetor).
+> The Go module path is now `github.com/rdkcentral/praetor`. To migrate, change
+> imports of `github.com/xmidt-org/praetor` to `github.com/rdkcentral/praetor`.
 
 ## Summary
 
@@ -24,7 +28,7 @@ Praetor provides a basic, opinionated way of integrating consul into a go.uber.o
 `praetor.Provide()` creates an `*api.Client` object as well as several of the commonly used services.
 
 ```go
-import github.com/xmidt-org/praetor
+import github.com/rdkcentral/praetor
 
 app := fx.New(
     praetor.Provide(),
@@ -52,7 +56,7 @@ app := fx.New(
 If an `api.Config` is provided within the application, it will be used to create the consul client.
 
 ```go
-import github.com/xmidt-org/praetor
+import github.com/rdkcentral/praetor
 
 app := fx.New(
     fx.Supply(
@@ -69,7 +73,7 @@ app := fx.New(
 A custom configuration can be easily integrated using the standard `go.uber.org/fx` tools.
 
 ```go
-import github.com/xmidt-org/praetor
+import github.com/rdkcentral/praetor
 
 type MyConfiguration struct {
     Scheme string
@@ -105,7 +109,7 @@ By participating, you agree to this Code.
 
 ## Install
 
-go get -u github.com/xmidt-org/praetor
+go get -u github.com/rdkcentral/praetor
 
 ## Contributing
 
