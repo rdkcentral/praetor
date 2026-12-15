@@ -46,6 +46,12 @@ func (rb *DefinitionsBuilder) DefineService(reg api.AgentServiceRegistration, op
 	rb.appendErrs(err)
 
 	if err == nil {
+		if rb.services == nil {
+			rb.services = make(serviceDefinitionSet)
+		}
+		if rb.allCheckIDs == nil {
+			rb.allCheckIDs = make(checkIDSet)
+		}
 		rb.appendErrs(
 			rb.allCheckIDs.merge(sd.checkIDs),
 			rb.services.add(sd),
